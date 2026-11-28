@@ -3,6 +3,7 @@
     <type>com.microchip.mplab.nbide.embedded.makeproject</type>
     <configuration>
         <data xmlns="http://www.netbeans.org/ns/make-project/1">
+            <name>xc8-pic18f25k83_voltmeter-0to35volts</name>
             <name>xc8-pic18f25k83_volmeter-0to35volts</name>
             <name>XC8-18F25K83_Voltmeter_0to35V</name>
             <name>XC8-18F25K83_Voltage_Meter</name>
